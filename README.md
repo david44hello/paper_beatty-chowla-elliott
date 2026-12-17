@@ -1,7 +1,8 @@
 # Frantzikinakis's (2020) Beatty Conjecture and Its Chowla Cousin Solved for Any Number of Sequences
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v201` (December 17, 2026)
+**Release:** `v201` (December 17, 2026)  
+**Zenodo Concept DOI:** [10.5281/zenodo.25316963](https://doi.org/10.5281/zenodo.25316963)
 
 This repository contains the frozen manuscript (`v201`), public LaTeX source, and Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization companion (`lean/`, `comparator/`, and `notes/`) for *Frantzikinakis's (2020) Beatty Conjecture and Its Chowla Cousin Solved for Any Number of Sequences*.
 
