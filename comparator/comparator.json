@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BeattyChowlaElliott",
+  "theorem_names": [
+    "BeattyChowlaElliott.target1_collision_freeness_and_entropy_deficit",
+    "BeattyChowlaElliott.target2_farey_spacing_and_component_sign_algebra",
+    "BeattyChowlaElliott.target3_nested_floors_and_short_interval_reduction",
+    "BeattyChowlaElliott.target4_return_window_obstructions_prop17",
+    "BeattyChowlaElliott.target5_thm12_thm13_cor16_moving_slope_and_chrst",
+    "BeattyChowlaElliott.target6_periodic_approximation_and_resonance_merging",
+    "BeattyChowlaElliott.target7_pretentious_distance_randomization_and_centering",
+    "BeattyChowlaElliott.target8_torus_taylor_leibniz_and_vandermonde",
+    "BeattyChowlaElliott.target9_second_derivative_cotangent_and_sharpness_witness",
+    "BeattyChowlaElliott.target10_thm11_thm14_thm52_frantzikinakis_and_elliott",
+    "BeattyChowlaElliott.target11_weyl_equidistribution_and_hper_prod_free_frantzikinakis",
+    "BeattyChowlaElliott.target12_full_small_c_sharpness_and_iterated_vdc"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
