@@ -30,21 +30,30 @@
 \subjclass[2020]{Primary 11N37, 11K31; Secondary 11B83, 37A44, 11N64}
 \keywords{Beatty sequences, Chowla conjecture, Frantzikinakis conjecture, Elliott inverse theorem, Liouville function, Sarnak disjointness, Farey spacing, Bohr sets}
 
+\usepackage{xurl}
+\dimen\footins=9.2in
 \begin{document}
 
 \maketitle
 
 \begin{center}
-\vspace{-1.2\baselineskip}
-\footnotesize First version: December 17, 2026. This version: December 17, 2026.
+\vspace{-1.6\baselineskip}
+\footnotesize \href{https://doi.org/10.5281/zenodo.25316964}{December 17, 2026}\footnotemark[1] \textperiodcentered{} \href{https://mathpreprints.org/IARSP.RWQGY}{mathpreprints.org/IARSP.RWQGY}
 \end{center}
-\vspace{0.5\baselineskip}
+\vspace{0.1\baselineskip}
 
 \begin{abstract}
-A 2020 conjecture of Frantzikinakis, together with a related Chowla-type conjecture of Crn\v{c}evi\'c, Hern\'andez, Rizk, Sereesuchart and Tao, predicts that multiplicative functions evaluated along several Beatty sequences $\lfloor \alpha_j n + \beta_j \rfloor$ with suitably independent slopes behave independently. Beyond the classical case of a single sequence, this was previously known only for two sequences in logarithmic averages, together with a partial cancellation result for three or more. We prove these conjectures in ordinary (unweighted) averages at every order $k \ge 1$, for all positive real slopes and real offsets, with no Diophantine conditions. If $1, \alpha_1, \dots, \alpha_k$ are linearly independent over $\mathbb{Q}$, correlations of real multiplicative functions $f_j : \mathbb{N} \to [-1,1]$ factor into the product of their mean values; for arbitrary slopes the limit always exists and is given by an explicit resonance formula on a torus. If the slope ratios are pairwise irrational, products of Liouville values $\lambda(\lfloor \alpha_j n + \beta_j \rfloor)$ cancel even against bounded deterministic perturbations and zero-entropy weights, which yields Beatty--Sarnak disjointness along moving orbits. We also prove a joint Liouville and M\"obius sign law that holds uniformly over all slopes in a compact range; a sharp inverse theorem for varying multiplicative functions at rationally independent slopes, in which the individual frequency height drops from the scale $X^{k-1}$ of integer affine forms to $O(X)$; extensions to convex Bohr windows, nilsequences and nested floor functions; and examples showing that unrestricted return-time windows fail. The proofs build on the recent proof of the extended Riemann hypothesis for Dedekind zeta functions, Vojdanovski's ordinary Chowla theorem for integer affine forms, and Pouly's affine inverse theorem. Elementary steps of the proofs are verified in Lean.\footnotemark
+A 2020 conjecture of Frantzikinakis, together with a related Chowla-type conjecture of Crn\v{c}evi\'c, Hern\'andez, Rizk, Sereesuchart and Tao, predicts that multiplicative functions evaluated along several Beatty sequences $\lfloor \alpha_j n + \beta_j \rfloor$ with suitably independent slopes behave independently. Beyond the classical case of a single sequence, this was previously known only for two sequences in logarithmic averages, together with a partial cancellation result for three or more. We prove these conjectures in ordinary (unweighted) averages at every order $k \ge 1$, for all positive real slopes and real offsets, with no Diophantine conditions. If $1, \alpha_1, \dots, \alpha_k$ are linearly independent over $\mathbb{Q}$, correlations of real multiplicative functions $f_j : \mathbb{N} \to [-1,1]$ factor into the product of their mean values; for arbitrary slopes the limit always exists and is given by an explicit resonance formula on a torus. If the slope ratios are pairwise irrational, products of Liouville values $\lambda(\lfloor \alpha_j n + \beta_j \rfloor)$ cancel even against bounded deterministic perturbations and zero-entropy weights, which yields Beatty--Sarnak disjointness along moving orbits. We also prove a joint Liouville and M\"obius sign law that holds uniformly over all slopes in a compact range; a sharp inverse theorem for varying multiplicative functions at rationally independent slopes, in which the individual frequency height drops from the scale $X^{k-1}$ of integer affine forms to $O(X)$; extensions to convex Bohr windows, nilsequences and nested floor functions; and examples showing that unrestricted return-time windows fail. The proofs build on the recent proof of the extended Riemann hypothesis for Dedekind zeta functions, Vojdanovski's ordinary Chowla theorem for integer affine forms, and Pouly's affine inverse theorem.\footnotemark[2]
 \end{abstract}
-\footnotetext{Selected structural, algebraic, analytic, and deductive steps of the proofs are verified in Lean 4 and checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; the full conjectures remain outside the formalization. Unconditional Lean proofs cover nine structural components (including iterated van der Corput bounds, zero-wraparound cube estimates, multidimensional Weyl equidistribution, and joint periodic equidistribution along Beatty sequences), together with conditional quantitative reductions from explicit analytic sampling, Frantzikinakis cell, and Elliott moment interfaces (all shown to be satisfiable). Lean source: \url{https://github.com/david44hello/paper_beatty-chowla-elliott/tree/v201/lean}}
-
+{\renewcommand{\footnotesize}{\fontsize{6.2}{7.1}\selectfont}
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_beatty-chowla-elliott/tree/main/timestamps}{timestamp proofs} on GitHub):
+\leftmargini=2\labelsep\begin{itemize}\raggedright
+\item \textbf{2026-12-17, 06:16 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25316964}{doi:10.5281/zenodo.25316964} (latest \href{https://doi.org/10.5281/zenodo.25316963}{25316963}) $\cdot$ \href{https://hexagonmath.org/2612.03286}{Hexagon 2612.03286}
+\item \textbf{2026-12-23, 10:15 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25560749}{doi:10.5281/zenodo.25560749} $\cdot$ \href{https://github.com/david44hello/paper_beatty-chowla-elliott/tree/v2}{GitHub v2}
+\end{itemize}}
+\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_beatty-chowla-elliott/tree/v2/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32). 9 of 12 checked statements are proved unconditionally (nine standalone structural components covering Beatty collision-freeness and entropy deficits of~Sections~2--3, Farey spacing and connected-component Walsh sign algebra of~Section~4, nested-floor error bounds, Sturmian carry complexity, and short-interval and partial-summation reductions of~Sections~3--5, abstract mean-zero return-window obstructions for~Proposition~1.7, periodic approximation and resonance merging of~Section~5, pretentious-distance and centering identities of~Section~6, logarithmic Taylor, discrete Leibniz, and Vandermonde height bounds of~Section~7, cotangent exponential-sum and one-step van der Corput bounds of~Section~7, and the full small-$c$ sharpness witness, $r$-fold iterated van der Corput inequality, and $r$-cube lemma of~Theorem~1.4 part~1 and~Section~7), and 3 (the conditional moving-slope and pairwise-irrational dyadic sign reductions for~Theorems~1.2 part~2 and~1.3, the pretentious-branch factorization and Elliott distance and height reductions for~Theorems~1.1 and~1.4, and the independence-driven pretentious-branch factorization for~Theorem~1.1 part~1 (whose first two clauses prove multidimensional Weyl and periodic Beatty equidistribution unconditionally)) are proved from four satisfiable intermediate paper interfaces encoding the masked fixed-height odd-block sampling bound, pretentious prime-sum and periodic-approximant equidistribution hypotheses, and Elliott distance and boxed/separated moment bounds (while the underlying analytic inputs from~\cite{Ope26,Voj26,Pou26a}, Proposition~3.1, and instantiation for the concrete Liouville function remain in the paper), passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). The full unconditional conjectures of~Theorems~1.1--1.4 and~5.2, Corollaries~1.5--1.6, the concrete Liouville instantiation of~Proposition~1.7, the strongly aperiodic branch, and the general orbit-closure Haar law are not formalized as stated.}
+}
+\setcounter{footnote}{2}
 
 \section{Introduction and Main Results}
 
@@ -1792,7 +1801,7 @@ Corollaries~1.5--1.6 \& Prop.~1.7 & Convex Bohr~\cite{TW25}; Nil-Bohr definition
 
 \section*{Acknowledgments}
 
-This work was done overwhelmingly by AI models, steered by the author, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result and claim in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author assumes full responsibility for the correctness of this manuscript.
 
 \begin{thebibliography}{CHRST24}
 
