@@ -18,15 +18,15 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
 \theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
-\newtheorem{openquestion}{Open Question}
+\newtheorem{openquestion}[theorem]{Open Question}
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 
-\title[Frantzikinakis's Beatty Conjecture and Its Chowla Cousin]{Frantzikinakis's (2020) Beatty Conjecture\\and Its Chowla Cousin Solved\\for Any Number of Sequences\texorpdfstring{\textsuperscript{*}}{}}
+\title[Frantzikinakis's Beatty Conjecture and Its Chowla Cousin]{Frantzikinakis's (2020) Beatty Conjecture\\and Its Chowla Cousin Solved\\for Any Number of Sequences}
 \author{Dave Goel}
-\thanks{\textsuperscript{*}The author plans to make substantial improvements to the presentation and readability of this manuscript in a future revision.}
 \subjclass[2020]{Primary 11N37, 11K31; Secondary 11B83, 37A44, 11N64}
 \keywords{Beatty sequences, Chowla conjecture, Frantzikinakis conjecture, Elliott inverse theorem, Liouville function, Sarnak disjointness, Farey spacing, Bohr sets}
 
@@ -35,90 +35,48 @@
 \begin{document}
 
 \maketitle
+\thispagestyle{empty}
 
 \begin{center}
 \vspace{-1.6\baselineskip}
 \footnotesize \href{https://doi.org/10.5281/zenodo.25316964}{December 17, 2026}\footnotemark[1] \textperiodcentered{} \href{https://mathpreprints.org/IARSP.RWQGY}{mathpreprints.org/IARSP.RWQGY}
 \end{center}
-\vspace{0.1\baselineskip}
+\vspace{-0.1\baselineskip}
 
 \begin{abstract}
-A 2020 conjecture of Frantzikinakis, together with a related Chowla-type conjecture of Crn\v{c}evi\'c, Hern\'andez, Rizk, Sereesuchart and Tao, predicts that multiplicative functions evaluated along several Beatty sequences $\lfloor \alpha_j n + \beta_j \rfloor$ with suitably independent slopes behave independently. Beyond the classical case of a single sequence, this was previously known only for two sequences in logarithmic averages, together with a partial cancellation result for three or more. We prove these conjectures in ordinary (unweighted) averages at every order $k \ge 1$, for all positive real slopes and real offsets, with no Diophantine conditions. If $1, \alpha_1, \dots, \alpha_k$ are linearly independent over $\mathbb{Q}$, correlations of real multiplicative functions $f_j : \mathbb{N} \to [-1,1]$ factor into the product of their mean values; for arbitrary slopes the limit always exists and is given by an explicit resonance formula on a torus. If the slope ratios are pairwise irrational, products of Liouville values $\lambda(\lfloor \alpha_j n + \beta_j \rfloor)$ cancel even against bounded deterministic perturbations and zero-entropy weights, which yields Beatty--Sarnak disjointness along moving orbits. We also prove a joint Liouville and M\"obius sign law that holds uniformly over all slopes in a compact range; a sharp inverse theorem for varying multiplicative functions at rationally independent slopes, in which the individual frequency height drops from the scale $X^{k-1}$ of integer affine forms to $O(X)$; extensions to convex Bohr windows, nilsequences and nested floor functions; and examples showing that unrestricted return-time windows fail. The proofs build on the recent proof of the extended Riemann hypothesis for Dedekind zeta functions, Vojdanovski's ordinary Chowla theorem for integer affine forms, and Pouly's affine inverse theorem.\footnotemark[2]
+We prove Frantzikinakis's (2020) Beatty conjecture and Conjecture~5.2 of Crn\v{c}evi\'c, Hern\'andez, Rizk, Sereesuchart, and Tao in ordinary averages for every fixed number $k \ge 1$ of Beatty sequences $\lfloor \alpha_j n + \beta_j \rfloor$ ($\alpha_j > 0$, $\beta_j \in \mathbb{R}$), under each conjecture's independence hypothesis. We assume no quantitative Diophantine approximation conditions. In the irrational-ratio Beatty setting, earlier full-cancellation results beyond $k=1$ reached only $k=2$ in logarithmic averages, together with a partial logarithmic bound in the homogeneous case for $k \ge 3$. When $1, \alpha_1, \dots, \alpha_k$ are linearly independent over $\mathbb{Q}$, we show that correlations of fixed real multiplicative functions into $[-1,1]$ factor into the product of their means. For arbitrary fixed slopes the limit still exists, and we evaluate it by an explicit torus resonance law. When the ratios $\alpha_i/\alpha_j$ are pairwise irrational, Liouville products cancel against bounded integer perturbations and bounded weights whose joint record is empirical-measure deterministic, and we deduce moving-orbit Beatty--Sarnak disjointness. We also prove a uniform moving-slope joint Liouville and M\"obius sign law on compact positive-slope and bounded-offset ranges, together with a sharp inverse theorem for varying multiplicative functions at fixed slopes with $1, \alpha_1, \dots, \alpha_k$ linearly independent over $\mathbb{Q}$. Finally, we obtain extensions to convex Bohr windows, continuous nilsequences, and nested floors within each theorem's scope, and counterexamples for unrestricted return windows. Our proofs build on recent preprints establishing the extended Riemann hypothesis and Vojdanovski's and Pouly's integer-affine theorems.\footnotemark[2]
 \end{abstract}
-{\renewcommand{\footnotesize}{\fontsize{6.2}{7.1}\selectfont}
+{\renewcommand{\footnotesize}{\fontsize{6.8}{7.8}\selectfont}
 \footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_beatty-chowla-elliott/tree/main/timestamps}{timestamp proofs} on GitHub):
 \leftmargini=2\labelsep\begin{itemize}\raggedright
 \item \textbf{2026-12-17, 06:16 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25316964}{doi:10.5281/zenodo.25316964} (latest \href{https://doi.org/10.5281/zenodo.25316963}{25316963}) $\cdot$ \href{https://hexagonmath.org/2612.03286}{Hexagon 2612.03286}
 \item \textbf{2026-12-23, 10:15 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25560749}{doi:10.5281/zenodo.25560749} $\cdot$ \href{https://github.com/david44hello/paper_beatty-chowla-elliott/tree/v2}{GitHub v2}
+\item \textbf{2026-12-24, 17:18 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25607740}{doi:10.5281/zenodo.25607740} $\cdot$ \href{https://github.com/david44hello/paper_beatty-chowla-elliott/tree/v3}{GitHub v3}
 \end{itemize}}
-\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_beatty-chowla-elliott/tree/v2/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32). 9 of 12 checked statements are proved unconditionally (nine standalone structural components covering Beatty collision-freeness and entropy deficits of~Sections~2--3, Farey spacing and connected-component Walsh sign algebra of~Section~4, nested-floor error bounds, Sturmian carry complexity, and short-interval and partial-summation reductions of~Sections~3--5, abstract mean-zero return-window obstructions for~Proposition~1.7, periodic approximation and resonance merging of~Section~5, pretentious-distance and centering identities of~Section~6, logarithmic Taylor, discrete Leibniz, and Vandermonde height bounds of~Section~7, cotangent exponential-sum and one-step van der Corput bounds of~Section~7, and the full small-$c$ sharpness witness, $r$-fold iterated van der Corput inequality, and $r$-cube lemma of~Theorem~1.4 part~1 and~Section~7), and 3 (the conditional moving-slope and pairwise-irrational dyadic sign reductions for~Theorems~1.2 part~2 and~1.3, the pretentious-branch factorization and Elliott distance and height reductions for~Theorems~1.1 and~1.4, and the independence-driven pretentious-branch factorization for~Theorem~1.1 part~1 (whose first two clauses prove multidimensional Weyl and periodic Beatty equidistribution unconditionally)) are proved from four satisfiable intermediate paper interfaces encoding the masked fixed-height odd-block sampling bound, pretentious prime-sum and periodic-approximant equidistribution hypotheses, and Elliott distance and boxed/separated moment bounds (while the underlying analytic inputs from~\cite{Ope26,Voj26,Pou26a}, Proposition~3.1, and instantiation for the concrete Liouville function remain in the paper), passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). The full unconditional conjectures of~Theorems~1.1--1.4 and~5.2, Corollaries~1.5--1.6, the concrete Liouville instantiation of~Proposition~1.7, the strongly aperiodic branch, and the general orbit-closure Haar law are not formalized as stated.}
+\footnotetext[2]{\raggedright Lean formalization forthcoming.}
 }
 \setcounter{footnote}{2}
 
-\section{Introduction and Main Results}
+\section{Introduction}
 
+Let $\lambda : \mathbb{N} \to \{-1, +1\}$ be the Liouville function, $\mu : \mathbb{N} \to \{-1, 0, +1\}$ the M\"obius function, and $\mathbb{D} = \{z \in \mathbb{C} : |z| \le 1\}$ the closed unit disk. Given positive real slopes $\alpha_1, \dots, \alpha_k > 0$ and real offsets $\beta_1, \dots, \beta_k \in \mathbb{R}$, we study correlations of multiplicative functions along the inhomogeneous Beatty sequences
+\begin{equation}
+  b_j(n) = \lfloor \alpha_j n + \beta_j \rfloor \qquad (1 \le j \le k),
+\end{equation}
+omitting the finitely many integers $n$ where an argument is nonpositive. For a single sequence ($k = 1$), classical exponential-sum bounds of Davenport \cite{Dav37} give $X^{-1} \sum_{n \le X} \lambda(\lfloor \alpha n + \beta \rfloor) = o(1)$ for every $\alpha > 0$ and $\beta \in \mathbb{R}$ (see \cite[\S 1, Footnote~1]{TW25}). Once $k \ge 2$, however, taking integer parts breaks exact dilation linearity, so the arithmetic-lattice arguments that work for integer shifts $a_j n + b_j$ no longer apply directly.
 
-Our main contributions are the following:
+Frantzikinakis \cite[Problem~2 Remark]{Fr20} (recorded as \cite[Conjecture~1.1]{TW25}) conjectured that if $1, \alpha_1, \dots, \alpha_k$ are linearly independent over $\mathbb{Q}$, then correlations of bounded real multiplicative functions along $b_1(n), \dots, b_k(n)$ factor into the product of their means. Crn\v{c}evi\'c, Hern\'andez, Rizk, Sereesuchart, and Tao \cite[Conjecture~5.2]{CHRST24} posed the companion Chowla conjecture for $\lambda(n)\lambda(\lfloor \alpha_2 n \rfloor)\cdots \lambda(\lfloor \alpha_k n \rfloor)$ in logarithmic averages. Earlier work in the irrational-ratio Beatty setting settled $k = 2$ in logarithmic averages \cite{CHRST24,TW25} and proved a nontrivial logarithmic bound ($\le 1 - \eta_k$) in the homogeneous case for $k \ge 3$ \cite[Theorem~1.6]{TW25}. Ordinary (unweighted) averages remained open for every $k \ge 2$.
+
+In this paper we prove both conjectures in ordinary averages for every fixed $k \ge 1$, assuming no quantitative Diophantine approximation conditions. Beyond the independent case, we classify arbitrary rationally dependent slopes on an orbit-closure torus, prove a uniform joint sign law as slopes vary over $[c, C]$, and show that the sharp varying Beatty--Elliott inverse height stays at $O(X)$ for all $k \ge 2$ (strictly below the integer-form scale $X^{k-1}$ when $k \ge 3$). We also locate the exact boundary where return-time windows preserve cancellation. Throughout, we build on the recent preprints proving the extended Riemann hypothesis for Dedekind zeta functions \cite{Ope26}, Vojdanovski's integer-affine ordinary Chowla theorem \cite{Voj26}, and Pouly's simultaneous affine inverse theorem \cite{Pou26a}.
 
 \begin{figure}[t!]
   \centering
   \includegraphics[width=\textwidth]{figs/fig1_beatty_landscape.pdf}
-  \caption{Beatty-sequence multiplicative correlation theory across six regimes. \textbf{(a)}~Prior literature established logarithmic averages for $k = 2$~\cite{CHRST24,TW25}, a partial cancellation bound for $k \ge 3$~\cite{TW25}, and integer-slope ordinary averages~\cite{Voj26,Pou26a}, leaving ordinary higher-order Beatty correlations, rational-dependence resonance laws, uniform moving slopes, the optimal $O(X)$ varying real-slope inverse scale, and nested generalized polynomials open. \textbf{(b)}~Theorems~1.1--1.4 and Corollaries~1.5--1.6 resolve all six ordinary-average regimes across every order $k \ge 1$ without Diophantine restrictions, while Proposition~1.7 locates the sharp return-window boundary.}
+  \caption{Proved upper bounds on $k$-point Beatty correlations of the Liouville function at pairwise irrational slope ratios $\alpha_i/\alpha_j \notin \mathbb{Q}$. \textbf{(a)}~Earlier work settled $k = 1$ in ordinary averages \cite{Dav37} and $k = 2$ in logarithmic averages~\cite{CHRST24,TW25}, plus a nontrivial logarithmic bound $\le 1 - \eta_k$ in the homogeneous case for $k \ge 3$~\cite[Theorem~1.6]{TW25}, leaving ordinary averages open for every $k \ge 2$ and full cancellation open for all $k \ge 3$. \textbf{(b)}~Theorems~1.1 and~1.2 establish full ordinary-average cancellation for every fixed $k \ge 1$, all positive slopes with pairwise irrational ratios, all real offsets, and bounded deterministic perturbations, with no quantitative Diophantine approximation conditions.}
   \label{fig:landscape}
 \end{figure}
 
-\begin{itemize}
-\item We resolve \textbf{Frantzikinakis's Beatty Conjecture} (the Beatty case of \cite[Problem 2]{Fr20}, singled out in the remark following Problem 2 and recorded as \cite[Conjecture 1.1]{TW25}) in \textbf{ordinary (unweighted) averages} at every fixed order $k \ge 1$ for all fixed multiplicative functions $f_1, \dots, f_k : \mathbb{N} \to [-1, 1]$ and all positive real slopes and offsets without Diophantine assumptions, and establish an explicit orbit-closure torus resonance formula covering all rationally dependent real slopes (\textbf{Theorem 1.1}). Previously this was known only for $k = 2$ in logarithmic averages (\cite[Theorem B]{CHRST24} for $\lambda(n)\lambda(\lfloor \alpha n \rfloor)$, and \cite[Theorem 1.2]{TW25} for pairs of Beatty sequences, with real-product factorization assuming independence with $1$) together with a partial cancellation bound for $k \ge 3$ (\cite[Theorem 1.6]{TW25}).
-\item We resolve \textbf{Conjecture 5.2 of Crn\v{c}evi\'c, Hern\'andez, Rizk, Sereesuchart, and Tao} (\cite[Conjecture 5.2]{CHRST24}) in \textbf{ordinary averages} at every order $k \ge 1$ for pairwise irrational slope ratios $\alpha_i/\alpha_j \notin \mathbb{Q}$, proving full joint uniformity of Liouville signs and vanishing of mixed $\lambda, \mu, \mu^2$ products carrying an odd combined exponent of $\lambda$ and $\mu$ at an isolated site against arbitrary bounded deterministic integer perturbations and arbitrary empirical-measure or uniform zero-entropy tests; this covers \textbf{moving-orbit Beatty--Sarnak disjointness} averaged over overlapping short-interval starts of every divergent length $L \to \infty$ with the orbit supremum inside (\textbf{Theorem 1.2}).
-\item We prove a \textbf{uniform moving-slope joint Liouville and M\"obius sign law} holding simultaneously across all moving positive slopes $\alpha_j \in [c, C]$ and offsets $|\beta_j| \le C$ with \textbf{no excluded slopes}, capturing moving rational resonances exactly through a fair-sign connected-component law on the rational-ratio graph of height at most $D_X$ ($D_X \to \infty$ with $D_X = o(X)$) via a universal Farey-spacing collision bound $O_{k,c,C}(1/M + D/X)$ (\textbf{Theorem 1.3}).
-\item We give a \textbf{sharp varying Beatty--Elliott inverse theorem} at fixed rationally independent slopes $1, \alpha_1, \dots, \alpha_k$: any non-negligible ordinary correlation of disk-valued multiplicative functions $f_j : \mathbb{N} \to \mathbb{D}$ varying with $X$ forces bounded conductors $q_j \ll 1$, bounded pretentious distances $\max_j D(f_j, \chi_j n^{it_j}; X) \ll 1$, bounded frequency sum $|\sum_{j=1}^k t_j| \ll 1$, and \textbf{optimal individual height $\max_j |t_j| \ll X$} at every order $k \ge 2$ (in the irrational-slope setting the optimal height scale drops to $O(X)$, compared with the sharp $X^{k-1}$ scale for integer affine forms proposed in \cite[Remark 1.9]{MRT15} and proved in \cite[\S 5.4]{Pou26a}), together with a general orbit-subtorus moment-polynomial inverse criterion (\textbf{Theorem 1.4}).
-\item We deduce ordinary higher-order Chowla and Elliott correlations over all Ter\"av\"ainen--Walker convex Bohr windows, all continuous nilsequences, all nilrotation return sets with null relative boundary on the orbit closure (\textbf{Corollary 1.5}), and all \textbf{nested bracket-linear generalized polynomials} (\textbf{Corollary 1.6}), while constructing explicit counterexamples showing that unrestricted measurable Bohr windows, Host--Kra $\mathrm{Nil}_d\,\mathrm{Bohr}_0$-supersets, and even an open return set of an irrational circle rotation fail (\textbf{Proposition 1.7}).
-
-\end{itemize}
-Throughout, our arguments build on the recent proof of the Extended Riemann Hypothesis for Dedekind zeta functions and Dirichlet $L$-functions \cite{Ope26} through the integer-affine ordinary Chowla theorem \cite{Voj26} and the simultaneous affine inverse theorem \cite{Pou26a} (Figure~\ref{fig:landscape} and Table~\ref{tab:overview} summarize the full comparison with prior results).
-
-
-\subsection{Background and Motivation}
-
-\begin{table}[t]
-\centering
-\caption{Comparison of prior logarithmic and integer-slope results with Theorems~1.1--1.4, Corollaries~1.5--1.6, and Proposition~1.7.}
-\label{tab:overview}
-\footnotesize
-\setlength{\tabcolsep}{4pt}
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}p{3.1cm} >{\raggedright\arraybackslash}X}
-\toprule
-\textbf{Regime} & \textbf{Prior Scope} & \textbf{Key Obstruction} & \textbf{This Paper} \\
-\midrule
-Frantzikinakis Beatty conjecture & $k=2$ log avg~\cite{CHRST24,TW25}; $99\%$ $k\ge 3$~\cite{TW25} & Floor destroys integer dilation lattice & \textbf{Theorems~1.1 \& 5.2:} Ordinary averages all $k\ge 1$ \& exact torus resonance law \\
-CHRST Conj.~5.2 \& Beatty--Chowla & $k=1$ Davenport; $k=2$ log avg~\cite{CHRST24}; int~\cite{Voj26} & Prime collisions $p\mid m, p\mid \lfloor \rho m\rfloor$ & \textbf{Theorem~1.2(1)--(2):} Ordinary CHRST~5.2, $2^{-k}$ signs, det.\ $w$, mixed $\lambda,\mu,\mu^2$ \\
-Beatty--Sarnak disjointness & Fixed integer shifts or log averages & Moving orbits inside short intervals & \textbf{Theorem~1.2(3):} $o(X)$ partitions \& all divergent $L \to \infty$ with $\sup_x$ inside \\
-Uniform moving-slope sign law & Fixed slopes only & Moving rational approximations & \textbf{Theorem~1.3:} Universal Farey bound $O(1/M+D/X)$ \& fair-sign component law \\
-Varying Elliott inverse theorem & Integer forms $O(X^{k-1})$~\cite{MRT15,Pou26a} & Oscillatory phase on rotation torus & \textbf{Theorem~1.4:} Sharp $O(X)$ height for all $k\ge 2$ \& orbit-subtorus moment criterion \\
-Return windows \& nested floors & $k=2$ log convex Bohr~\cite{TW25} & Unrestricted return sets fail & \textbf{Cors.~1.5--1.6 \& Prop.~1.7:} Convex Bohr, nilsequences, nested floors \& 3 obstructions \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
-
-Let $\lambda : \mathbb{N} \to \{-1, +1\}$ denote the Liouville function, $\mu : \mathbb{N} \to \{-1, 0, +1\}$ the M\"obius function, and $\mathbb{D} = \{z \in \mathbb{C} : |z| \le 1\}$ the closed unit disk. For positive real slopes $\alpha_1, \dots, \alpha_k > 0$ and real offsets $\beta_1, \dots, \beta_k \in \mathbb{R}$, consider the inhomogeneous Beatty sequences
-\begin{equation}
-  b_j(n) = \lfloor \alpha_j n + \beta_j \rfloor \qquad (1 \le j \le k),
-\end{equation}
-omitting the finitely many indices $n$ for which any argument is nonpositive. At length $k = 1$, classical exponential-sum estimates of Davenport give $X^{-1} \sum_{n \le X} \lambda(\lfloor \alpha n \rfloor) = o(1)$ for every $\alpha > 0$ (see \cite[\S 1, Footnote 1]{TW25}), and the same Weyl-equidistribution argument yields $X^{-1} \sum_{n \le X} \lambda(\lfloor \alpha n + \beta \rfloor) = o(1)$ for every $\beta \in \mathbb{R}$. For $k \ge 2$, the multiplicative independence of Beatty sequences at irrational slope ratios was formulated in full generality by Frantzikinakis (\cite[Problem 2 Remark]{Fr20}), Crn\v{c}evi\'c--Hern\'andez--Rizk--Sereesuchart--Tao (\cite[Conjecture 5.2]{CHRST24}), and Ter\"av\"ainen--Walker (\cite[Conjecture 1.1]{TW25}). Prior breakthroughs established the $k = 2$ case in logarithmic averages (first for $\lambda(n)\lambda(\lfloor \alpha n \rfloor)$ in \cite[Theorem B]{CHRST24} and then for general pairs $(\lfloor \alpha_1 n + \beta_1 \rfloor, \lfloor \alpha_2 n + \beta_2 \rfloor)$ with $\alpha_1/\alpha_2 \notin \mathbb{Q}$ in \cite[Theorem 1.2]{TW25}, with real-product factorization requiring independence of $1, \alpha_1, \alpha_2$), alongside a $99\%$ logarithmic cancellation theorem for $k \ge 3$ in \cite[Theorem 1.6]{TW25}, building on logarithmic Chowla methods (\cite{Tao16}).
-
-Recent advances on fixed integer affine forms $L_j(n) = a_j n + b_j$ ($a_j \in \mathbb{N}, b_j \in \mathbb{Z}$) establish ordinary unweighted Chowla correlations of all orders (\cite{Voj26}, using \cite{Ope26}), the simultaneous corrected Elliott inverse theorem (\cite{Pou26a}, using \cite{Ope26} and \cite{Voj26}), and a separate product obstruction for large-prime weighted correlations (\cite{Pou26b}). Those results rely fundamentally on integer linearity: rescaling an integer affine form $a_j n + b_j$ by a divisor $d$ yields $a_j(dn) + d b_j$, keeping every translated site on an exact arithmetic lattice where distinct divisors $d \neq d'$ at the same $v = d L_0(n)$ automatically produce disjoint translated arguments because $a_0 b_j - a_j b_0 \neq 0$ (\cite[\S 2.2]{Pou26a}). For irrational real slopes $\alpha_j$, the floor operation destroys exact additivity under dilation and creates potential divisor collisions $d y_j(m) = d' y_j(m')$ whenever a prime $p$ divides both $m$ and $\lfloor \rho_j m \rfloor + e_j(m)$.
-
-The central innovation of this paper is a collision-free divisor-sampling and entropy-deficit mechanism (Section 3) paired with a universal Farey-spacing height bound (Section 4) and an Archimedean iterated van der Corput analysis on the fractional-part torus (Section 7). Crucially:
-
-\begin{enumerate}
-\item At a single distinguished integer site $m$, discarding primes $p \in S$ dividing both $m$ and $y_j(m) = \lfloor \rho_j m \rfloor + e_j(m)$ eliminates all divisor collisions across $d \neq d' \in \mathcal{D}$ at cost $O(1/p^2)$ per fixed prime $p$ (via irrational rotation, without any Diophantine rate) --- and uniformly over all moving slopes on height-$> M$ pairs at total cost $O_{k,c,C}(1/M + 1/P)$ via Farey spacing, before Cauchy--Schwarz.
-\item Unconditional mixed distinct-shift moments of the distinguished function $R$ on scaled intervals $[aX, bX]$ supply full entropy $H(\sigma) = H \log 2 - o_X(1)$ for sign roundings without ever requiring conditional equidistribution against irrational rotations or deterministic metadata.
-\item For varying complex multiplicative functions, transferring Pouly's \cite[Theorem 4.1]{Pou26a} mixed-moment centering to the Beatty sites reduces the correlation to an oscillatory Archimedean phase $\sum_{j=1}^k t_j \log b_j(n)$ on cells of the fractional-part torus; because the fractional offsets $q_j = (\beta_j - \{\alpha_j n + \beta_j\})/\alpha_j$ vary independently across the torus rather than staying constant as in integer shifts, higher-order finite differences on the torus reduce the optimal individual frequency scale to $O(X)$ at every order $k \ge 2$ (compared with the sharp $X^{k-1}$ scale for integer affine forms).
-
-\end{enumerate}
-
-\subsection{Statements of the Main Theorems}
+\subsection{Setup and Main Results}
 
 
 Throughout, for $X \ge 1$ and an interval $I \subset [X, 2X]$ (or $[1, X]$), we write ordinary averages as $X^{-1} \sum_{n \in I}$ (with prefixes $[1, X]$ recovered from $[X, 2X]$ by dyadic summation, and logarithmic averages on $(U, V]$ with $V/U \to \infty$ following by partial summation for fixed functions). A sequence $z : \mathbb{N} \to \mathcal{A}$ in a compact metric space $\mathcal{A}$ is called \emph{empirical-measure deterministic} if every weak limit of the ordinary prefix empirical shift measures $N^{-1}\sum_{n=1}^N \delta_{T^n z}$ on $\mathcal{A}^{\mathbb{N}}$ has Kolmogorov--Sinai measure-theoretic entropy zero. For any $a, b \in \mathbb{N}$, we define the reduced rational height
@@ -151,6 +109,8 @@ always exists and equals the explicit orbit-closure torus average described in T
 \end{enumerate}
 \end{theorem}
 
+Theorem~1.1 treats fixed unperturbed Beatty sequences. When at least one site carries a strongly aperiodic function such as $\lambda$, we can allow bounded deterministic perturbations, zero-entropy weights, and moving dynamical orbits.
+
 \begin{theorem}[{Ordinary Beatty--Chowla, CHRST Conjecture 5.2, and Moving-Orbit Beatty--Sarnak Disjointness}]
 Let $k \ge 1$. For positive real slopes $\alpha_j > 0$, real offsets $\beta_j \in \mathbb{R}$, and bounded integer sequences $e_j : \mathbb{N} \to \mathbb{Z}$, set $\tilde{b}_j(n) = \lfloor \alpha_j n + \beta_j \rfloor + e_j(n)$.
 
@@ -179,6 +139,8 @@ and for every sequence of lengths $L = L(X) \to \infty$ with $L \le X$,
 \end{enumerate}
 \end{theorem}
 
+In Theorem~1.2 the slopes are fixed. If instead the slopes $\alpha_j$ and offsets $\beta_j$ vary freely with $X$, rational ratios of small height can appear and disappear; our next theorem captures those moving resonances uniformly across all slopes in $[c, C]$ without excluding any exceptional set.
+
 \begin{theorem}[{Uniform Moving-Slope Joint Liouville and M\"obius Sign Law with Moving Rational Resonances}]
 Fix $k \ge 1$ and constants $0 < c \le C < \infty$. Let $D_X$ be any sequence with $D_X \to \infty$ and $D_X = o(X)$ (for instance $D_X = \sqrt{X}$). For each $X \ge 2$, let slopes $\alpha_j \in [c, C]$ and offsets $\beta_j \in [-C, C]$ ($1 \le j \le k$) vary arbitrarily with $X$, let $I \subseteq [X, 2X]$ be an arbitrary subinterval, and let $e_1, \dots, e_k : \mathbb{N} \to \mathbb{Z} \cap [-C, C]$ and $w : \mathbb{N} \to \mathbb{D}$ be either fixed empirical-measure deterministic data or uniform zero-topological-entropy dynamical tests as in Section 3.4. Put $b_j(n) = \lfloor \alpha_j n + \beta_j \rfloor + e_j(n)$.
 
@@ -194,6 +156,8 @@ where $\lambda(a/b) := \lambda(a)\lambda(b)$ is the completely multiplicative ex
 Moreover, multiplying each coordinate $\Sigma_i^{(D_X)}(n)$ by the actual squarefree indicator $\mathbf{1}_{\mathrm{sf}}(b_i(n)) = \mu^2(b_i(n))$ yields the identical uniform $o(1)$ approximation for the joint M\"obius vector $(\mu(b_1(n)), \allowbreak \dots, \allowbreak \mu(b_k(n)))$ (and arbitrary mixed polynomials in $\lambda, \mu, \mu^2$).
 
 \end{theorem}
+
+For general complex-valued multiplicative functions $f_j : \mathbb{N} \to \mathbb{D}$ that vary with $X$, correlations can persist even at irrational slopes via Archimedean twists $n^{it_j}$. Theorem~1.4 classifies all such correlations and shows that independent fractional parts force the optimal individual height to stay at $O(X)$ for every $k \ge 2$, in contrast to the sharp $X^{k-1}$ scale of integer affine forms \cite{MRT15,Pou26a}.
 
 \begin{theorem}[{Sharp Varying Beatty--Elliott Inverse Theorem and Orbit-Subtorus Moment Criterion}]
 Fix $k \ge 1$, positive real slopes $\alpha_1, \dots, \alpha_k > 0$ such that $1, \alpha_1, \dots, \alpha_k$ are linearly independent over $\mathbb{Q}$, real offsets $\beta_1, \dots, \beta_k \in \mathbb{R}$, a positive integer $M$, and $\delta > 0$. There exist constants $K, X_0 > 0$ depending only on $k, \alpha_1, \dots, \alpha_k, \beta_1, \dots, \beta_k, M, \delta$ with the following property. Suppose $X \ge X_0$, $I \subseteq [X, 2X]$ is an interval, $w : \mathbb{Z} \to \mathbb{D}$ (so $|w(n)| \le 1$) is a weight determined by the residues of $n$ and $b_j(n) = \lfloor \alpha_j n + \beta_j \rfloor$ modulo $M$, and $f_1, \dots, f_k : \mathbb{N} \to \mathbb{D}$ are multiplicative functions (possibly varying with $X$) satisfying
@@ -213,6 +177,8 @@ Furthermore:
 
 \end{enumerate}
 \end{theorem}
+
+Our next two corollaries apply Theorems~1.1--1.4 to structured return-time weights and iterated floors, while Proposition~1.7 shows that the regularity hypotheses on the return window cannot be removed.
 
 \begin{corollary}[{Convex Bohr Windows, Continuous Nilsequences, and Null-Boundary Nilrotation Returns}]
 In Theorems 1.2--1.3 and on every cancelling (strongly aperiodic) cell of Theorem 1.1, the deterministic weight $w(n)$ may be taken to be:
@@ -239,9 +205,47 @@ Unrestricted return windows fail even at length $k = 1$ with $b_1(n) = n$:
 \end{enumerate}
 \end{proposition}
 
+\subsection{Earlier Work}
+
+Figure~\ref{fig:landscape} and Table~\ref{tab:overview} compare our theorems with earlier work. For a single sequence ($k = 1$), Davenport's exponential-sum bound \cite{Dav37} implies ordinary cancellation of $\lambda(\lfloor \alpha n + \beta \rfloor)$ for every $\alpha > 0$ and $\beta \in \mathbb{R}$ \cite[\S 1, Footnote~1]{TW25}. For $k = 2$, Crn\v{c}evi\'c, Hern\'andez, Rizk, Sereesuchart, and Tao \cite[Theorem~B]{CHRST24} proved logarithmic cancellation for $\lambda(n)\lambda(\lfloor \alpha n \rfloor)$ when $\alpha \notin \mathbb{Q}$, building on Tao's logarithmic two-point Chowla method \cite{Tao16}. Ter\"av\"ainen and Walker \cite[Theorem~1.2]{TW25} extended logarithmic cancellation to general inhomogeneous pairs $(\lfloor \alpha_1 n + \beta_1 \rfloor, \lfloor \alpha_2 n + \beta_2 \rfloor)$: they proved real-product factorization when $1, \alpha_1, \alpha_2$ are $\mathbb{Q}$-independent, vanishing for $\lambda$ whenever $\alpha_1/\alpha_2 \notin \mathbb{Q}$, and a complete logarithmic criterion for $\lambda$ at rational ratios $\alpha_1/\alpha_2 \in \mathbb{Q}$ in part~(3). They also proved logarithmic cancellation for $k = 2$ integer forms over convex Bohr sets \cite[Theorem~1.5]{TW25} and a nontrivial logarithmic cancellation bound ($\le 1 - \eta_k$) for homogeneous $k \ge 3$ \cite[Theorem~1.6]{TW25}. Because \cite[Conjecture~5.2]{CHRST24} was posed in logarithmic averages, our ordinary-average Theorem~1.2(2) resolves it via partial summation (Section~5.2).
+
+\begin{table}[t]
+\centering
+\caption{Comparison of prior logarithmic and integer-slope results with Theorems~1.1--1.4, Corollaries~1.5--1.6, and Proposition~1.7.}
+\label{tab:overview}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}p{3.1cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Regime} & \textbf{Prior Scope} & \textbf{Key Obstruction} & \textbf{This Paper} \\
+\midrule
+Frantzikinakis Beatty conjecture~\cite{Fr20} & $k=2$ log avg~\cite[Thm.~1.2]{TW25}; nontrivial ($\le 1-\eta$) $k\ge 3$~\cite[Thm.~1.6]{TW25} & Floor destroys integer dilation lattice & \textbf{Theorems~1.1 \& 5.2:} Ordinary averages all $k\ge 1$ \& exact torus resonance law \\
+CHRST Conj.~5.2 \& Beatty--Chowla & $k=1$~\cite{Dav37}; $k=2$ log~\cite{CHRST24,TW25}; $\le 1-\eta$ $k\ge 3$~\cite{TW25}; int~\cite{Voj26} & Prime collisions $p\mid m, p\mid \lfloor \rho m\rfloor$ & \textbf{Theorem~1.2(1)--(2):} Ordinary CHRST~5.2, $2^{-k}$ signs, det.\ $w$, odd-site $\lambda,\mu,\mu^2$ \\
+Beatty--Sarnak disjointness & Fixed shifts~\cite{Voj26} or log averages~\cite{CHRST24,TW25} & Moving orbits inside short intervals & \textbf{Theorem~1.2(3):} $o(X)$ partitions \& all divergent $L \to \infty$ with $\sup_x$ inside \\
+Uniform moving-slope sign law & Fixed slopes only~\cite{CHRST24,TW25} & Moving rational approximations & \textbf{Theorem~1.3:} Universal Farey bound $O_{k,c,C}(1/M+D/X)$ \& fair-sign component law \\
+Varying Elliott inverse theorem & Integer forms $O(X^{k-1})$~\cite{MRT15,Pou26a} & Oscillatory phase on rotation torus & \textbf{Theorem~1.4:} Sharp $O(X)$ height ($1, \alpha_1, \dots, \alpha_k$ $\mathbb{Q}$-indep., $k\ge 2$) \& subtorus criterion \\
+Return windows \& nested floors & $k=2$ log integer forms on convex Bohr~\cite[Thm.~1.5]{TW25}; Nil-Bohr~\cite{HK11} & Unrestricted return sets fail & \textbf{Cors.~1.5--1.6 \& Prop.~1.7:} Convex Bohr, nilsequences, nested floors \& 3 obstructions \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+On the integer-affine side, Matom\"aki, Radziwi\l{}\l{}, and Tao \cite{MRT15} proved averaged forms of the Chowla and Elliott conjectures and identified the $X^{k-1}$ individual frequency-height scale for integer shifts \cite[Remark~1.9]{MRT15}. More recently, preprints establish ordinary Chowla correlations of all orders for fixed integer forms $a_j n + b_j$ (\cite{Voj26}, using \cite{Ope26}), the unaveraged simultaneous varying affine inverse theorem confirming the sharp $X^{k-1}$ integer scale (\cite{Pou26a}, using \cite{Ope26,Voj26}), and a separate product criterion for large-prime weighted correlations \cite{Pou26b}. In the integer setting, scaling $a_j n + b_j$ by a divisor $d$ gives $a_j(dn) + d b_j$, so distinct divisors $d \neq d'$ meeting at $v = d L_0(n)$ automatically produce distinct translated sites whenever $a_0 b_j - a_j b_0 \neq 0$ \cite[\S 2.2]{Pou26a}. Real slopes break that lattice: taking floors creates divisor collisions $d y_j(m) = d' y_j(m')$ whenever a prime $p$ divides both $m$ and $\lfloor \rho_j m \rfloor + e_j(m)$.
+
+\subsection{Idea of the Proof}
+
+Three mechanisms carry the integer-affine tools across the floor nonlinearity with no quantitative Diophantine conditions.
+
+First, we isolate one distinguished integer site $m$ and remove every prime $p \in S$ that divides both $m$ and $y_j(m) = \lfloor \rho_j m \rfloor + e_j(m)$ (Section~3). To see why, consider $k = 2$ with $(m, \lfloor \rho m \rfloor)$: if $p \mid m$ and $p \mid \lfloor \rho m \rfloor$, then scaling $m/p$ by $d = p$ and $m$ by $d' = 1$ can make the second-site arguments collide across distinct divisors. Once shared primes are discarded, no two divisors $d \neq d' \in \mathcal{D}$ can collide. For fixed irrational $\rho_j$, writing $m = p r$, equidistribution of $\{\rho_j r\}$ bounds the discarded density by $O_C(1/p^2)$ per prime $p$, with no irrationality measure required. We then obtain full Shannon entropy $H(\sigma) = H\log 2 - o_X(1)$ for sign roundings directly from unconditional distinct-shift moments of the distinguished site on scaled intervals, bypassing any need to condition on irrational rotations or deterministic metadata.
+
+Second, when slopes move freely in $[c, C]$, we cannot discard bad rational approximations. Instead, we prove an elementary Farey-spacing bound in Section~4: pairs of sites with intermediate ratio height $M < h \le D$ have density $O_{k,c,C}(1/M + D/X)$, so height-$> M$ pairs suffer common-prime collisions $p \ge P$ at total density $O_{k,c,C}(1/M + 1/P)$, a cost we pay before applying Cauchy--Schwarz. The remaining low-height pairs (height $\le D_X$) define a moving resonance graph $G_{n, D_X}$ whose connected components carry independent fair signs (Theorem~1.3). For fixed slopes (Section~5), we split the orbit-closure subtorus into finitely many polyhedral cells and merge proportionally identical sites on each cell. Any cell that carries a strongly aperiodic product cancels, and we integrate the periodic small-prime approximations on the remaining cells against Haar measure (Theorems~1.1, 1.2, and~5.2, Corollaries~1.5--1.6, and Proposition~1.7).
+
+Third, when the complex multiplicative functions vary with $X$ (Sections~6--7), we transfer Pouly's \cite[Theorem~4.1]{Pou26a} mixed-moment centering to the Beatty sites. That step reduces any non-negligible correlation to an oscillatory Archimedean phase $\sum_{j=1}^k t_j \log b_j(n)$ on cells of the fractional-part torus. Expanding $\log(\alpha_j n + \beta_j - \{\alpha_j n + \beta_j\})$ around $\log(\alpha_j n)$ produces the linear moment $M_1(y) = X^{-1}\sum_{j=1}^k t_j q_j(y)$, where $q_j(y) = (\beta_j - \{\alpha_j n + \beta_j\})/\alpha_j$. Unlike fixed integer shifts, the coordinates $y_j$ vary independently across the torus when $1, \alpha_1, \dots, \alpha_k$ are $\mathbb{Q}$-independent. We apply iterated van der Corput differencing on the torus to force every polynomial coefficient of $M_1(y)$ (and all higher moments) to stay bounded, which immediately forces $|t_j| \ll X$ for every $j$. That bound drops the optimal individual height from the sharp integer scale $X^{k-1}$ \cite{MRT15,Pou26a} down to $O(X)$ for every $k \ge 3$, while our small-$c$ witness shows that $O(X)$ is sharp for every $k \ge 2$ (Theorem~1.4).
+
+Section~2 collects notation and the external theorems we invoke, Sections~3--7 carry out the proof in the order above, Section~8 states a conjecture for nonlinear Beatty sequences and three open questions, and Appendix~\ref{app:summary} summarizes the external theorems and proof ingredients across sections.
 
 
-\section{Preliminaries, Notation, and Cited Inputs}
+
+\section{Preliminaries, Notation, and Cited Results}
 
 
 
@@ -270,10 +274,10 @@ For any positive slope $\alpha \in [c, C]$, offset $\beta \in [-C, C]$, and inte
 values of $n$ can map to any given integer, and for $n \in [1, 2X]$ we have $\tilde{b}(n) \in [-2C - 1, 2CX + 2C]$.
 
 
-\subsection{Cited Inputs}
+\subsection{Cited Results}
 
 
-We record the exact external theorems used in our proofs.
+We record the exact external theorems from the recent preprints \cite{Ope26,Voj26,Pou26a} used in our proofs.
 
 \begin{theorem}[{Extended Riemann Hypothesis for Dedekind Zeta Functions and Dirichlet $L$-Functions, \cite[Theorem 1.1 and Corollary 1.2, \S 20.8]{Ope26}}]
 For every number field $K$, every zero of the Dedekind zeta function $\zeta_K(s)$ in $0 < \Re(s) < 1$ satisfies $\Re(s) = 1/2$. In particular, every zero of every Dirichlet $L$-function $L(s, \chi)$ in $0 < \Re(s) < 1$ satisfies $\Re(s) = 1/2$.
@@ -615,10 +619,10 @@ For the overlapping short-interval average (1.9), keep the actual sequence $A(n)
 
 
 
-The obstruction to independent signs is visible in the integers being sampled. For example, if two arguments are $2m$ and $3m$, their Liouville signs agree for every $m$. Even when such identities change with $n$, we can recover the joint distribution by retaining only ratios of small height. The proof uses the same spacing estimate twice, first to compare different height cutoffs and then to separate the letters used by the sampler.
+The obstruction to independent signs is visible in the integers being sampled. For example, if two arguments are $2m$ and $3m$, their Liouville signs agree for every $m$. Even when such identities change with $n$, we can recover the joint distribution by retaining only ratios of small height. The proof uses the same spacing estimate twice, first to compare different height cutoffs and then to separate the letters used by the sampler (Figure~\ref{fig:farey-components} illustrates the resulting collision landscape and connected-component sign model).
 
 
-\subsection{A spacing estimate}
+\subsection{A Spacing Estimate}
 
 
 Throughout this section let $I$ be any interval in $[X,2X]$. Write $b_j(n)=\lfloor\alpha_j n+\beta_j\rfloor+e_j(n)$, where $0<c\le\alpha_j\le C$, $\lvert\beta_j\rvert\le C$ and the integer errors satisfy $\lvert e_j(n)\rvert\le C$. All these data may depend on $X$. Implicit constants in the geometric estimates may depend on $c,C,k$. For sufficiently large $X$,
@@ -669,7 +673,7 @@ Sum over $L=M,2M,4M,\ldots$ with $L<D$. A common prime at least $P$ forces heigh
 
 
 
-\subsection{Recording the ratios}
+\subsection{Recording the Ratios}
 
 
 Extend $\lambda$ to positive rationals by $\lambda(a/b)=\lambda(a)\lambda(b)$. Complete multiplicativity and $\lambda(d)^2=1$ make this well defined. On vertices $1,\ldots,k$ draw the labelled graph
@@ -772,6 +776,13 @@ The letters here are signs, so we store them exactly using an alphabet of size t
 
 
 
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig2_farey_collision_and_components.pdf}
+  \caption{Prime-collision landscape and conditional fair-sign model for moving Beatty slopes (Lemma~4.1 and Theorem~1.3). \textbf{(a)}~Empirical density at $X = 10^4$ that some prime $p \in S := \{7, 11, 13, 17, 19\}$ divides both $m$ and $\lfloor \rho m \rfloor$ across $\rho \in [0.5, 2.5]$, showing sharp resonance spikes at low-height rationals ($\rho = 2/3, 1, 4/3, 3/2, 2$) alongside the fixed-irrational limiting benchmark $1 - \prod_{p \in S}(1 - 1/p^2) \approx 4.03\%$ (note that finite-$X$ dips below $4.03\%$ near rational slopes reflect why Lemma~4.1 gives an upper bound rather than a lower floor). \textbf{(b)}~For $k = 4$ moving sites and any cutoff $D_X \to \infty$ with $D_X = o(X)$, the conditional model entropy $H(\Sigma^{(D_X)} \mid G_{n, D_X}) = c(G_{n, D_X})\ln 2$ and support size $2^{c(G_{n, D_X})}$ (conditioned on $G_{n, D_X}$ and its edge ratios) as the number of connected components $c$ decreases from $4$ (no edges, all observed heights $> D_X$) to $1$.}
+  \label{fig:farey-components}
+\end{figure}
+
 \subsection{Proof of Theorem 1.3}
 
 
@@ -827,7 +838,7 @@ At fixed $R$ these masks depend only on the residues of the arguments modulo $\p
 In particular the actual squarefree indicators are retained, with all their dependencies. This concludes the proof of Theorem 1.3. $\square$
 
 
-\subsection{Iterated integer parts}
+\subsection{Iterated Integer Parts}
 
 
 The preceding estimates also explain the class of perturbations produced by nesting floors. Consider a fixed number $r$ of operations
@@ -859,7 +870,7 @@ For a moving family this counts words for each fixed choice of parameters with a
 There are two distinct sources of dependence. Rational proportionality can identify signs coming from different arguments. Even when no such identification occurs, the residues of the arguments at small primes can still be dependent. We first isolate the part that cancels against deterministic weights, and then evaluate the residual periodic contributions.
 
 
-\subsection{One isolated site}
+\subsection{One Isolated Site}
 
 
 \begin{lemma}[{cancellation at an isolated argument}]
@@ -936,7 +947,7 @@ off the events $p^J\mid b_j(n)$ for $p\le R$ or $p^2\mid b_j(n)$ for $p>R$. Thei
 
 
 
-\subsection{Sign independence and moving orbits}
+\subsection{Sign Independence and Moving Orbits}
 
 
 Suppose the slopes have pairwise irrational ratios. For each fixed $M$, the compact interval of possible ratios contains only finitely many fractions of height at most $M$. By (4.5), for all sufficiently large $X$ the graph $G_M(n)$ has no edges throughout $[X,2X]$. Thus (4.17), followed by $M\to\infty$, gives
@@ -968,7 +979,7 @@ For any fixed bounded sequence $a(n)$ whose prefix means tend to $A$, write $E(t
 The last estimate follows by cutting at a fixed large threshold. In \cite[Conjecture 5.2]{CHRST24} the slopes other than 1 are irrational and rationally independent among themselves, so every pair, including pairs involving 1, has irrational ratio. Their asserted logarithmic cancellation follows from (5.9) and (5.11). Equations (4.23)--(4.25) give the same sign conclusion for nested forms with the specified effective slopes. This proves Theorem 1.2.
 
 
-\subsection{Real multiplicative functions}
+\subsection{Real Multiplicative Functions}
 
 
 We next return to fixed, unperturbed $b_j(n)=\lfloor\alpha_jn+\beta_j\rfloor$. Call a bounded function $f$ periodically approximable in mean if it is a limit of bounded periodic functions for the seminorm $\limsup_{Y\to\infty}Y^{-1}\sum_{m\le Y}\lvert f(m)\rvert$. All approximants below have modulus at most one.
@@ -994,7 +1005,7 @@ For $R$ exceeding the conductor define the periodic approximation
 Here $R_R$ is the rough part from (2.1) at cutoff $R$. The notation in (5.14) describes a periodic function despite the rough part itself being unbounded. If a valuation reaches $J$ the value is zero. Otherwise the valuations and the quotient modulo the conductor $q$ are determined by $m\bmod q\prod_{p\le R}p^J$. Since $\lvert f(p)-\chi(p)\rvert=1-f(p)\chi(p)$ for $p>R$, (5.6) holds for $U_{f,R,J}$ with this new numerator. It follows that $f$ is periodically approximable in mean, by taking $J\to\infty$ and then $R\to\infty$. In particular $f$ has a mean. A strongly aperiodic function has mean zero by Lemma 5.1 with no competitors and argument $n$. We have also proved existence of all individual moments by applying the dichotomy to powers.
 
 
-\subsection{The resonance formula}
+\subsection{The Resonance Formula}
 
 
 \begin{theorem}[{evaluation on the orbit closure}]
@@ -1073,7 +1084,7 @@ For fixed $R,J$ the orbit is equidistributed on $K_L$. Indeed a torus character 
 Passing to the two limits gives (1.4). Apply the result to powers of each function, taking the zeroth power to be identically one, and approximate continuous tests uniformly by polynomials on $[-1,1]^k$. The individual limiting distributions exist since probability measures on the compact interval have weakly convergent subsequences and the moments determine every such limit. The product formula for all monomials identifies the joint distribution as their product. In particular squarefree masks here have independent limiting Bernoulli laws of parameter $\prod_p(1-p^{-2})=1/\zeta(2)=6/\pi^2$ by (4.20)--(4.21) and finite residue counting. The same polynomial approximation gives existence of the joint law at dependent slopes with the moments given by (5.19). Equation (5.11) gives the corresponding logarithmic statements, including \cite[Conjecture 1.1]{TW25} in the Beatty case singled out in \cite[\S 1.6, remark after Problem 2]{Fr20}. $\square$
 
 
-\subsection{Orbit tests and nested forms}
+\subsection{Orbit Tests and Nested Forms}
 
 
 \begin{proof}[Proof of Corollary 1.5]
@@ -1092,7 +1103,7 @@ Next let $T$ be translation by $a$ on a compact nilmanifold $K=G/\Gamma$ as in \
 \end{equation}
 If $K$ is disconnected, endow each connected component with its intrinsic metric and assign a common distance exceeding all component diameters between distinct components; there are finitely many components and translation permutes them. Compactness and a finite coordinate atlas cover $K$ by $O_K(\epsilon^{-\dim K})$ balls of radius $\epsilon$ for $0<\epsilon<1$, so balls of radius a small constant multiple of $\epsilon(1+H)^{1-d}$ span length-$H$ orbit segments to accuracy $\epsilon$ using polynomially many centers. Hence $(K,T)$ has zero topological entropy, and Lemma~3.5 yields the claim for continuous observations and their uniform limits.
 
-Finally set $Y=\overline{\{T^n x_0:n\ge0\}}$ and let $B$ be the boundary of a return window $U$ relative to $Y$, assuming that the upper density of visits to shrinking neighborhoods of $B$ vanishes. Outside each such open neighborhood in $Y$, the two level sets of $\mathbf 1_U$ are disjoint compact sets, so taking the distance to the zero set divided by the sum of distances to both level sets produces a continuous map $g_\epsilon:Y\to[0,1]$ matching $\mathbf 1_U$ off the neighborhood (taking a constant if one level set is empty). Consequently
+Finally set $Y=\overline{\{T^n x_0:n\ge0\}}$ and let $B$ be the boundary of a return window $U$ relative to $Y$, assuming that the upper density of visits to shrinking neighborhoods of $B$ vanishes. Outside each open $\epsilon$-neighborhood $N_\epsilon(B)$ of $B$ in $Y$, the compact subset $K_\epsilon := (Y \cap U) \setminus N_\epsilon(B) = \overline{Y \cap U} \setminus N_\epsilon(B)$ is disjoint from the closed set $F := \overline{Y \setminus U} \subseteq (Y \setminus U) \cup B$, so taking the distance to $F$ divided by the sum of distances to $F$ and $K_\epsilon$ produces a continuous inner approximant $g_\epsilon:Y\to[0,1]$ satisfying $0 \le g_\epsilon \le \mathbf 1_U$ (hence $\{g_\epsilon \neq 0\} \subseteq U$, preserving any separation hypothesis on $\operatorname{supp}(w)$ in Theorem~1.2(1)) and matching $\mathbf 1_U$ off $N_\epsilon(B)$ (taking $g_\epsilon \equiv 0$ if $K_\epsilon = \emptyset$, or $g_\epsilon \equiv 1$ if $F = \emptyset$). Consequently
 \begin{equation}
   \lim_{\epsilon\downarrow0}\limsup_{X\to\infty}
  \frac1X\sum_{n\le X}
@@ -1110,7 +1121,7 @@ To see explicitly that the extra cuts cause no loss, their values on a length $H
 
 
 
-\subsection{Limits of the return-set conclusions}
+\subsection{Limits of the Return-Set Conclusions}
 
 
 \begin{proof}[Proof of Proposition 1.7]
@@ -1149,7 +1160,7 @@ The counterexamples concern unrestricted windows. For a given window, vanishing 
 
 
 
-\section{\texorpdfstring{Varying Multiplicative Arrays, $W \to \infty$ Centering, and Disk-Valued Randomization}{Varying Multiplicative Arrays, W to infty Centering, and Disk-Valued Randomization}}
+\section{\texorpdfstring{Varying Multiplicative Arrays and $W \to \infty$ Centering}{Varying Multiplicative Arrays and W to infty Centering}}
 
 
 In this section we reduce the study of large correlations of varying disk-valued multiplicative functions along Beatty forms to oscillatory Archimedean phases weighted by fixed-period residue functions. Throughout Sections 6 and 7, let $k \ge 1$ be fixed, let $b_j(n) = \lfloor \alpha_j n + \beta_j \rfloor$ ($1 \le j \le k$) be Beatty forms with fixed positive real slopes $\alpha_j > 0$ and real offsets $\beta_j \in \mathbb{R}$, and let $I = I_X \subset [X, 2X]$ be a subinterval. We write $M_j := \lceil \alpha_j^{-1} \rceil + 1$ for the uniform multiplicity bound of the map $n \mapsto b_j(n)$ on $\mathbb{Z}$, and we write $C_0 \ge 1$ for a fixed constant depending only on the forms such that $1 \le b_j(n) \le C_0 X$ for all $1 \le j \le k$ and all $n \in [X, 2X]$ once $X$ is sufficiently large. We also write $L = \log X$, $R = \log L$, and $z = \exp(L^{1/3})$, matching \cite[(3.2)]{Pou26a} with $\alpha = 1$. Whenever \cite{Pou26a} invokes the Generalized Riemann Hypothesis for Dirichlet $L$-functions via \cite[Lemma 3.1]{Pou26a}, that hypothesis is supplied by \cite[Corollary 1.2]{Ope26}.
@@ -1435,7 +1446,7 @@ so $1 - \Re(a \bar{c}) \le 2(1 - \Re(a \bar{b})) + 2(1 - \Re(b \bar{c}))$ (match
 
 
 
-\section{\texorpdfstring{Archimedean Analysis on the Rotation Torus, Iterated van der Corput, and the Sharp $O(X)$ Height Bound}{Archimedean Analysis on the Rotation Torus, Iterated van der Corput, and the Sharp O(X) Height Bound}}
+\section{\texorpdfstring{Phase Analysis on the Torus and the $O(X)$ Height Bound}{Phase Analysis on the Torus and the O(X) Height Bound}}
 
 
 We now complete the proof of Theorem 1.4, establishing both the sharp individual height bound $\max_j |t_j| \ll X$ for rationally independent slopes $1, \alpha_1, \dots, \alpha_k$ (together with its sharpness witness for all $k \ge 2$) and the general orbit-subtorus moment-polynomial inverse criterion for arbitrary fixed real slopes without proportional collisions.
@@ -1685,12 +1696,12 @@ Because $\Lambda_X \to \infty$ (with $\Lambda_X = O(X)$), the right-hand side te
 \begin{figure}[t]
   \centering
   \includegraphics[width=\textwidth]{figs/fig3_elliott_height_sharpness.pdf}
-  \caption{Optimal individual frequency scale in the varying Beatty--Elliott inverse theorem (Theorem~1.4 and Section~7). \textbf{(a)}~Log-log comparison of sharp individual frequency scales $\max_j |t_j|$ versus $X$: integer affine forms require $X^{k-1}$~\cite{MRT15,Pou26a}, whereas independent fractional-part torus shifts collapse the optimal scale to $O(X)$ at every order $k \ge 2$ for rationally independent real slopes. \textbf{(b)}~Exact correlation magnitude $|X^{-1}\sum_{X < n \le 2X} \lfloor \sqrt{2}\,n\rfloor^{icX}\lfloor \sqrt{3}\,n\rfloor^{-icX}|$ at $X = 40{,}000$ versus $c = |t_1|/X = |t_2|/X$, confirming the Theorem~1.4(1) sharpness witness ($c \approx 0.055$, correlation $> 1/2$, analytic floor $\cos(1/4) \approx 0.969$) and oscillatory decay once $c \gg 1$.}
+  \caption{Optimal individual frequency scale in the varying Beatty--Elliott inverse theorem (Theorem~1.4 and Section~7). \textbf{(a)}~Log-log comparison of sharp individual frequency scales $\max_j |t_j|$ versus $X$: integer affine forms require $X^{k-1}$~\cite{MRT15,Pou26a}, whereas independent fractional-part torus shifts hold the sharp scale at $O(X)$ for every $k \ge 2$ at fixed slopes with $1, \alpha_1, \dots, \alpha_k$ linearly independent over $\mathbb{Q}$ (a strict drop from $X^{k-1}$ whenever $k \ge 3$). \textbf{(b)}~Exact correlation magnitude $|X^{-1}\sum_{X < n \le 2X} \lfloor \sqrt{2}\,n\rfloor^{icX}\lfloor \sqrt{3}\,n\rfloor^{-icX}|$ at $X = 40{,}000$ versus $c = |t_1|/X = |t_2|/X$, confirming the Theorem~1.4(1) sharpness witness ($c \approx 0.055$, correlation $0.9999 > 1/2$, analytic floor $\cos(1/4) \approx 0.969$) and oscillatory decay once $c \gg 1$.}
   \label{fig:elliott}
 \end{figure}
 
-\subsection{\texorpdfstring{Proof of Theorem 1.4 (sharp $O(X)$ height, sharpness witness, and general subtorus criterion)}{Proof of Theorem 1.4 (sharp O(X) height, sharpness witness, and general subtorus criterion)}}
-Figure~\ref{fig:elliott} illustrates the $X^{k-1} \to O(X)$ frequency-height collapse and the exact sharpness witness of Theorem~1.4(1).
+\subsection{Proof of Theorem 1.4}
+Figure~\ref{fig:elliott} illustrates the sharp $O(X)$ frequency-height scale (collapsing strictly from $X^{k-1}$ for $k \ge 3$) and the exact $X = 40{,}000$ sharpness witness of Theorem~1.4(1).
 
 
 
@@ -1757,47 +1768,58 @@ which on $0$-dimensional cells ($b = 0$, integer affine forms) reduces identical
 
 \section{Discussion}\label{sec:discussion}
 
-Theorems~1.1--1.4 and Corollaries~1.5--1.6 settle the ordinary-average Frantzikinakis and Crn\v{c}evi\'c--Hern\'andez--Rizk--Sereesuchart--Tao Beatty correlation conjectures at every order $k \ge 1$ without Diophantine restrictions, extend joint Liouville and M\"obius uniformity simultaneously across all moving real slopes with exact rational-resonance laws, and establish the sharp $O(X)$ varying Beatty--Elliott inverse scale at every order $k \ge 2$. Proposition~1.7 demonstrates that the continuity and boundary-measure hypotheses in Corollary~1.5 cannot be dropped to unrestricted measurable Bohr sets, Host--Kra $\mathrm{Nil}_d\,\mathrm{Bohr}_0$-supersets, or arbitrary open circle-rotation return sets.
+We have proved the ordinary-average Frantzikinakis and Crn\v{c}evi\'c--Hern\'andez--Rizk--Sereesuchart--Tao Beatty conjectures for every fixed $k \ge 1$ with no quantitative Diophantine approximation conditions. We have also proved a uniform joint Liouville and M\"obius sign law for moving slopes, and we showed that the sharp varying Beatty--Elliott inverse height stays at $O(X)$ for every $k \ge 2$. On the other hand, our three examples in Proposition~1.7 show that we cannot drop the boundary-measure and continuity hypotheses in Corollary~1.5 to unrestricted measurable Bohr sets, Host--Kra $\mathrm{Nil}_d\,\mathrm{Bohr}_0$-supersets, or arbitrary open circle-rotation return sets.
 
-Three concrete problems remain open beyond the scope of our theorems.
+Four natural directions lie beyond the linear-floor methods developed here: one concrete conjecture for nonlinear Beatty sequences and three open questions.
+
+\begin{conjecture}[Nonlinear and Polynomial Beatty Correlations]\label{conj:nonlinear}
+Let $k \ge 1$ be fixed and let $f_1, \dots, f_k : \mathbb{N} \to [-1, 1]$ be fixed multiplicative functions.
+\begin{enumerate}
+\item (Fractional powers.) Let $\theta > 1$ with $\theta \notin \mathbb{N}$, let $\alpha_1, \dots, \alpha_k > 0$, and let $\beta_1, \dots, \beta_k \in \mathbb{R}$. If $\alpha_i/\alpha_j \notin \mathbb{Q}$ for all $i \neq j$, then $X^{-1} \sum_{n \le X} \prod_{j=1}^k \lambda(\lfloor \alpha_j n^\theta + \beta_j \rfloor) = o(1)$. If moreover $1, \alpha_1, \dots, \alpha_k$ are linearly independent over $\mathbb{Q}$, then $X^{-1} \sum_{n \le X} \prod_{j=1}^k f_j(\lfloor \alpha_j n^\theta + \beta_j \rfloor) \to \prod_{j=1}^k M(f_j)$.
+\item (Polynomial Beatty sequences.) Let $d \ge 2$ and let $P_j(n) = \alpha_j n^d + \dots$ ($1 \le j \le k$) be real polynomials with positive leading coefficients such that $1, \alpha_1, \dots, \alpha_k$ are linearly independent over $\mathbb{Q}$. Then $X^{-1} \sum_{n \le X} \prod_{j=1}^k \lambda(\lfloor P_j(n) \rfloor) = o(1)$ and $X^{-1} \sum_{n \le X} \prod_{j=1}^k f_j(\lfloor P_j(n) \rfloor) \to \prod_{j=1}^k M(f_j)$.
+\end{enumerate}
+\end{conjecture}
+
+In part~(1), for $k = 1$, $\alpha_1 = 1$, and $\beta_1 = 0$ (Piatetski--Shapiro sequences), cancellation of $\lambda$ is known when $\theta > 1$ is sufficiently close to $1$, whereas general $\theta > 1$ and all $k \ge 2$ remain open. In part~(2), requiring irrationality of the leading coefficients (and not merely pairwise irrational ratios, which is vacuous at $k = 1$) avoids trivial square obstructions such as $P_1(n) = n^2$, where $\lambda(n^2) \equiv +1$. Corollary~1.6 reaches arbitrary nested bracket-linear generalized polynomials because they remain approximately linear under dilation $n \mapsto dn$; for $n^\theta$ or degree-$d$ polynomials ($d \ge 2$), dilation rescales the leading term by $d^\theta$ or $d^d$ rather than $d$, breaking linear divisor sampling in Section~3.
 
 \begin{openquestion}[Quantitative Rates Under Diophantine Conditions]\label{oq:rates}
-Theorems~1.1--1.3 establish qualitative $o(1)$ cancellation with zero Diophantine assumptions on the real slopes $\alpha_j$. When the slope ratios $\alpha_i/\alpha_j$ satisfy an explicit irrationality measure (for instance, badly approximable or Roth-type slopes), what explicit savings in $X$ can be obtained in ordinary higher-order Beatty--Chowla correlations?
+Theorems~1.1--1.3 yield qualitative $o(1)$ cancellation with no quantitative Diophantine hypotheses on the slopes $\alpha_j$. When the ratios $\alpha_i/\alpha_j$ satisfy an explicit irrationality measure (for example, badly approximable or Roth-type slopes), what explicit power or logarithmic savings in $X$ hold for ordinary higher-order Beatty--Chowla correlations?
 \end{openquestion}
 
-\begin{openquestion}[Polynomial and Nonlinear Beatty Arguments]\label{oq:nonlinear}
-Corollary~1.6 resolves arbitrary nested bracket-linear generalized polynomials of fixed depth $r \ge 1$. Do ordinary higher-order Chowla and Elliott correlations likewise hold along nonlinear floor sequences such as $\lfloor \alpha n^\theta \rfloor$ ($\theta > 1$, $\theta \notin \mathbb{N}$) or polynomial Beatty sequences $\lfloor \alpha_j n^2 + \beta_j n + \gamma_j \rfloor$ with rationally independent leading coefficients?
+\begin{openquestion}[Pointwise Short-Interval Beatty--Sarnak Disjointness]\label{oq:short-interval}
+Theorem~1.2(3) establishes moving-orbit Beatty--Sarnak disjointness averaged over starting points $m \le X$ for every divergent length $L(X) \to \infty$ with the orbit supremum inside. For which exponents $\theta \in (0, 1)$ does pointwise Beatty--Sarnak disjointness hold on every individual short interval $[X, X + X^\theta]$ without averaging over $m$?
 \end{openquestion}
 
-\begin{openquestion}[Unweighted Short-Interval Pointwise Beatty--Sarnak Disjointness]\label{oq:short-interval}
-Theorem~1.2(3) proves moving-orbit Beatty--Sarnak disjointness averaged over all starting points $m \le X$ for every divergent length $L(X) \to \infty$ with the orbit supremum inside. For which growing lengths $L(X) = X^\theta$ ($\theta < 1$) does pointwise Beatty--Sarnak disjointness hold on every single short interval $[X, X + L(X)]$ without averaging over $m$?
+\begin{openquestion}[Sharp Height Exponent for Partially Dependent Slopes]\label{oq:dependent-height}
+In Theorem~1.4, $\mathbb{Q}$-linear independence of $1, \alpha_1, \dots, \alpha_k$ cannot be relaxed to pairwise irrational slope ratios $\alpha_i/\alpha_j \notin \mathbb{Q}$. For example, at $k = 3$ with $(\alpha_1, \alpha_2, \alpha_3) = (\sqrt{2}, \sqrt{3}, \sqrt{2} + \sqrt{3})$, $\beta_j = 0$, and $w \equiv 1$, the measure-$1/2$ torus cell $\{\sqrt{2}\,n\} + \{\sqrt{3}\,n\} < 1$ satisfies $b_3(n) = b_1(n) + b_2(n)$ identically. Taking $f_j(n) = n^{it_j}$ with $t_1 = -\frac{\sqrt{2}}{\sqrt{2}+\sqrt{3}}\,cX^2$, $t_2 = -\frac{\sqrt{3}}{\sqrt{2}+\sqrt{3}}\,cX^2$, and $t_3 = cX^2$ makes both $M_0$ and $M_1(y)$ vanish identically on that cell while the complement cell oscillates to $o(1)$, giving correlation $> 1/4$ at height $\asymp X^2$ for small fixed $c > 0$. For arbitrary fixed positive slopes with pairwise irrational ratios whose orbit-closure torus $\mathbb{T}^b$ has intermediate dimension $1 \le b < k$ (more generally, on a cell with $m_0 \ge 2$ separated merged sites in Theorem~1.4(2)), what is the exact sharp height exponent $e \in \{1, \dots, m_0 - 1\}$?
 \end{openquestion}
 
 \appendix
 
-\section{Summary of Cited Inputs and Structural Mechanism Ledger}\label{app:ledger}
+\section{Summary of External Theorems and Proof Ingredients}\label{app:summary}
 
-Table~\ref{tab:ledger} records every external theorem invoked across Sections~2--7 together with the new mechanism introduced in this paper for real Beatty slopes and deterministic perturbations.
+Table~\ref{tab:summary} records each external theorem invoked across Sections~2--7 alongside the corresponding construction introduced in this paper for real Beatty slopes and deterministic perturbations.
 
-\begin{table}[ht!]
+\begin{table}[h!]
 \centering
-\caption{External inputs and new structural mechanisms across Theorems~1.1--1.4 and Corollaries~1.5--1.6.}
-\label{tab:ledger}
+\caption{External theorems and proof ingredients across Theorems~1.1--1.4 and Corollaries~1.5--1.6.}
+\label{tab:summary}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}X}
 \toprule
-\textbf{Result} & \textbf{External Inputs Invoked} & \textbf{New Mechanism in This Paper} \\
+\textbf{Result} & \textbf{External Theorems Invoked} & \textbf{Construction in This Paper} \\
 \midrule
 Proposition~3.1 \& Lemmas~3.2--3.5 & Dyadic divisor concentration~\cite{Pou26a,Voj26} & Collision-free prime exclusion $\mathcal{E}_{\mathrm{coll}}(S)$ + unconditional sign-word entropy deficit (no rotation conditioning) \\
-Theorem~1.3 \& Lemmas~4.1--4.2 & Integer-affine ordinary Chowla~\cite{Voj26,Ope26} & Elementary Farey-spacing bound $O(1/M + D/X)$ + height-$\le D_X$ connected-component fair-sign model $\Sigma^{(D_X)}$ \\
+Theorem~1.3 \& Lemmas~4.1--4.2 & Integer-affine ordinary Chowla~\cite{Voj26,Ope26} & Elementary Farey-spacing bound $O_{k,c,C}(1/M + D/X)$ + height-$\le D_X$ connected-component fair-sign model $\Sigma^{(D_X)}$ \\
 Theorems~1.1, 1.2 \& 5.2 & Corrected Elliott corollary~\cite{Pou26a,Ope26}; integer Chowla~\cite{Voj26} & Inverse-branch floor reduction + orbit-closure proportionality-cell decomposition and periodic small-prime approximation \\
-Theorem~1.4 \& Sections~6--7 & Simultaneous affine inverse, twist separation, \& pretentious asymptotic~\cite{Pou26a,Ope26} & $W \to \infty$ centering + disk randomization + $r$-fold van der Corput on rotation torus collapsing $X^{k-1} \to O(X)$ \\
+Theorem~1.4 \& Sections~6--7 & Simultaneous affine inverse, twist separation, \& pretentious asymptotic~\cite{Pou26a,Ope26} & $W \to \infty$ centering + disk randomization + $r$-fold van der Corput on rotation torus collapsing $X^{k-1} \to O(X)$ ($k \ge 3$) \\
 Corollaries~1.5--1.6 \& Prop.~1.7 & Convex Bohr~\cite{TW25}; Nil-Bohr definitions~\cite{HK11} & Zero-entropy continuity-set verification, nested floor carry budget, and three explicit return-window counterexamples \\
 \bottomrule
 \end{tabularx}
 \end{table}
 \FloatBarrier
+\clearpage
 
 \section*{Acknowledgments}
 
@@ -1810,6 +1832,11 @@ D.~Crn\v{c}evi\'c, F.~Hern\'andez, K.~Rizk, K.~Sereesuchart, and R.~Tao,
 \emph{On the multiplicative independence between $n$ and $\lfloor \alpha n \rfloor$},
 Acta Arith.~\textbf{213} (2024), no.~3, 193--226; arXiv:2211.15830v4.
 \url{https://doi.org/10.4064/aa230115-18-2}
+
+\bibitem[Dav37]{Dav37}
+H.~Davenport,
+\emph{On some infinite series involving arithmetical functions (II)},
+Q.\ J.\ Math.~\textbf{os-8} (1937), no.~1, 313--320.
 
 \bibitem[Fr20]{Fr20}
 N.~Frantzikinakis,
